@@ -1,4 +1,5 @@
-Use this link to find our project details: [Documentation For Newton's Sunlight Seeker]
+Use this link to find our project details (prices, parts, schematic): [Documentation Link](https://docs.google.com/document/d/1IHjDpGhEGYvSrTsLehtoSzCsxU5Pvv6ZDAVGaKjEqGU/edi)
+
 
 ## Purpose of Project:
 
@@ -9,6 +10,7 @@ Use this link to find our project details: [Documentation For Newton's Sunlight 
 ### Our solution:
 Design a plant gondola that lives in your windowsill, and reads the amount of light to determine which spot is sunniest for your plant to be, and then moves the plant with a motor accordingly.
 
+### Parts List is in the Documentation Link at the top:
 
 
 
@@ -19,7 +21,10 @@ Design a plant gondola that lives in your windowsill, and reads the amount of li
 
 
 
-The link below is to our project presentation:[Power-point Presentation for the Sunlight Seeker]
+
+
+
+The link below is to our project presentation:[Power-point Presentation for the Sunlight Seeker][Power-Point Link](https://docs.google.com/presentation/d/10JkQ6XTTHX4CfAtV4l1ZAd50juA3KPFyYr-HNtuBC-A/edit#slide=id.g812a934a11_0_163)
 
 
 
