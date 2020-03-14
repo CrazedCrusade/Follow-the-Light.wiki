@@ -24,7 +24,7 @@ Design a plant gondola that lives in your windowsill, and reads the amount of li
 
 
 
-The link below is to our project presentation:[Power-point Presentation for the Sunlight Seeker][Power-Point Link](https://docs.google.com/presentation/d/10JkQ6XTTHX4CfAtV4l1ZAd50juA3KPFyYr-HNtuBC-A/edit#slide=id.g812a934a11_0_163)
+The link below is to our project presentation:[Power-Point Link](https://docs.google.com/presentation/d/10JkQ6XTTHX4CfAtV4l1ZAd50juA3KPFyYr-HNtuBC-A/edit#slide=id.g812a934a11_0_163)
 
 
 
